@@ -1,0 +1,24 @@
+feature,coefficient
+deal_stage_Qualified,-0.13449148754828213
+lead_source_Partner,-0.07913445553280953
+industry_EdTech,-0.06369648657839541
+industry_HealthTech,-0.0426192080777724
+deal_stage_Proposal,-0.03853845208726062
+region_North America,-0.03760136010927071
+product_type_Enterprise,-0.03380817750501457
+region_APAC,-0.03239575849395137
+industry_Ecommerce,-0.03065022973101252
+product_type_Pro,-0.022420886152058492
+industry_SaaS,-0.01694828571365613
+product_type_Core,-0.013071172670411985
+lead_source_Outbound,-0.005579123497603432
+region_Europe,-0.003343001737052277
+lead_source_Referral,-0.0019294225717817605
+sales_cycle_days,-0.0010391883065426245
+deal_amount,1.1637871121588625e-06
+region_India,0.004039886586475843
+deal_stage_Demo,0.01277774036123193
+lead_source_Inbound,0.01734277338852494
+deal_stage_Negotiation,0.044080113044325214
+deal_stage_Closed,0.04687186066634176
+industry_FinTech,0.08461397821070428
